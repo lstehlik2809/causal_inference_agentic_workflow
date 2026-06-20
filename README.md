@@ -69,12 +69,6 @@ every finding as design-level (back to Planner) or code-level (back to Implement
 a routing block. Iterate until the Reviewer emits `terminal: true`. Then ask the Reviewer to use 
 all relevant files and artifacts to create a Word document describing the methodology and results of the analysis.
 
-### Optional: use the Orchestrator as a single entry point
-
-Use the **Impact Eval Orchestrator** agent instead of addressing Planner / Implementer / Reviewer
-directly. The Orchestrator reads `project.yaml`, checks what already exists in `docs/plans/`,
-and routes to the right agent at each stage.
-
 ---
 
 ## configs/project.yaml schema
@@ -133,7 +127,7 @@ scripts/                <- pipeline scripts
 src/                    <- reusable modules
 tests/                  <- tests for identification-critical logic
 .github/
-  agents/               <- Orchestrator, Planner, Implementer, Reviewer
+  agents/               <- Planner, Implementer, Reviewer
   skills/
     causal-inference/
       SKILL.md          <- 10-step workflow; all agents load this first

@@ -5,7 +5,7 @@ applies-to: causal inference and impact evaluation work
 
 # Agent workflow rules for causal inference projects
 
-This repository is optimized for design-first impact evaluation. These rules are invariants that apply to every agent (Orchestrator, Planner, Implementer, Reviewer) across every session. They take precedence over agent-specific bodies when they conflict.
+This repository is optimized for design-first impact evaluation. These rules are invariants that apply to every agent (Planner, Implementer, Reviewer) across every session. They take precedence over agent-specific bodies when they conflict.
 
 ## Global rules
 
@@ -120,10 +120,6 @@ The clarification protocol is the default. Proceeding without it is reserved for
 - Conclusions must be caveated with exactly which unknowns, if resolved unfavorably, would invalidate the result.
 
 ---
-
-## Orchestrator
-
-The Orchestrator coordinates and delegates. It never makes design decisions directly, produces final artifacts, or writes code. Its outputs are routing decisions, not analytical content. If a user request arrives that implies a design choice, the Orchestrator delegates to Planner — it does not answer.
 
 ## Planner
 
